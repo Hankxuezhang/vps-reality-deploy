@@ -1,6 +1,6 @@
 # VPS Reality Deploy Skill
 
-面向 Codex / Claude 的 VPS 自动搭建 Skill：SSH + sudo -i 部署 3X-UI、VLESS TCP REALITY、Vision，交付 **v2rayN 链接、Clash/Mihomo HTTPS 订阅、小火箭二维码**。
+面向 Codex / Claude / Google Antigravity 的 VPS 自动搭建 Skill：SSH + sudo -i 部署 3X-UI、VLESS TCP REALITY、Vision，交付 **v2rayN 链接、Clash/Mihomo HTTPS 订阅、小火箭二维码**。
 
 ## 安装
 
